@@ -1,0 +1,7 @@
+# GitHub Pages builds the Markdown pages (privacy policies) with Jekyll; the HTML pages are served as they are.
+title: NerdMelons
+markdown: kramdown
+exclude:
+  - docs
+  - scripts
+  - README.md

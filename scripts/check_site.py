@@ -17,8 +17,9 @@ from urllib.parse import urlparse
 LINK_HOSTS = {
     "www.linkedin.com", "linkedin.com", "github.com", "play.google.com", "nerdmelons.com",
     "www.nerdmelons.com", "www.anthropic.com", "privacy.anthropic.com", "openlibrary.org",
-    "archive.org", "policies.google.com", "developers.google.com", "www.cloudflare.com",
+    "archive.org", "policies.google.com", "developers.google.com", "www.cloudflare.com", "books.google.com",
 }
+SKIP_FILES = {"README.md"}
 SKIP_DIRS = {".git", ".superpowers", "docs", "scripts", "node_modules", "_site", ".jekyll-cache"}
 
 
@@ -67,7 +68,7 @@ def check(root):
     pretty = permalinks(root)
     problems = []
     files = [f for f in root.rglob("*") if f.suffix in (".html", ".md")
-             and not any(p in SKIP_DIRS for p in f.relative_to(root).parts)]
+             and f.name not in SKIP_FILES and not any(p in SKIP_DIRS for p in f.relative_to(root).parts)]
     for f in files:
         text = f.read_text()
         name = f.relative_to(root)

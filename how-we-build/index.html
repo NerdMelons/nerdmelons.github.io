@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How we build · NerdMelons</title>
+<meta name="description" content="Two people, real apps, built with AI agents in days. How NerdMelons works.">
+<link rel="icon" href="/assets/img/favicon.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="grid-paper">
+<a class="skip" href="#main">Skip to the content</a>
+
+<nav class="barnav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/assets/img/nerdmelons-logo.jpg" alt="" width="44" height="44">NerdMelons</a>
+    <span class="links"><a href="/#apps">Apps</a><a href="/how-we-build/" aria-current="page">How we build</a></span>
+  </div>
+</nav>
+
+<main id="main">
+  <section class="section intro">
+    <div class="wrap">
+      <h1>Two people. Real apps. Built with AI agents, in days.</h1>
+      <p class="lede">We write the product thinking and the house rules. Agents write most of the code, and we review every change. Here is what that looks like in numbers and in practice.</p>
+      <div class="stats">
+        <div class="stat"><div class="n">263</div><div class="l">commits on Shelfish</div></div>
+        <div class="stat"><div class="n">14</div><div class="l">days from first commit to testing on Google Play</div></div>
+        <div class="stat"><div class="n">95%</div><div class="l">of commits co-authored with Claude</div></div>
+        <div class="stat"><div class="n">1 day</div><div class="l">Shelfhop, PRD to clickable prototype</div></div>
+      </div>
+      <p class="split-label" id="split-label">Shelfish commits: 14 by people alone, 249 co-authored with Claude</p>
+      <div class="split" role="img" aria-labelledby="split-label"><div class="people-part"></div><div class="agent-part"></div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>The loop</h2>
+      <ol class="loop">
+        <li><div class="num" aria-hidden="true">1</div><h3>Write the why</h3><p>A short PRD: who it's for, what's in and what's not.</p></li>
+        <li><div class="num" aria-hidden="true">2</div><h3>Set the rules</h3><p>An AGENTS.md every agent reads before it touches code.</p></li>
+        <li><div class="num" aria-hidden="true">3</div><h3>Agents build</h3><p>One branch per task. Agents plan, code and test.</p></li>
+        <li><div class="num" aria-hidden="true">4</div><h3>We review</h3><p>Every change is a pull request a person approves.</p></li>
+        <li><div class="num" aria-hidden="true">5</div><h3>Ship and learn</h3><p>A prototype or beta in real hands, then back to step 1.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <h2>From the workbench</h2>
+      <div class="bench-cards">
+        <figure>
+          <pre><span class="c-green"># AGENTS.md (excerpt, Shelfhop)</span>
+- Treat open product decisions as proposals until confirmed.
+- Label mock records clearly. Preserve source attribution.
+- Keep child mode free of personal data collection.
+- Keep credentials out of Git.</pre>
+          <figcaption>The house rules our agents work under.</figcaption>
+        </figure>
+        <figure>
+          <pre><span class="c-yellow">$</span> git log --oneline
+9f0d867 Let the reading check move one level per tap
+61f9caf Use in-page sheets for confirmations
+40f4a4e Rebuild the prototype around the MVP flow
+26ac2c2 Propose a self-assessment in the PRD</pre>
+          <figcaption>One day of Shelfhop: written by agents, reviewed by us.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section last" style="border-bottom: 0">
+    <div class="wrap">
+      <h2>Our bench</h2>
+      <ul class="tools">
+        <li>Claude Code</li>
+        <li>Codex</li>
+        <li>Antigravity</li>
+        <li>Gemini (our logo)</li>
+        <li>Expo · React Native</li>
+        <li>SQLite</li>
+        <li>Python</li>
+        <li>GitHub</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© NerdMelons</span>
+    <a href="https://www.linkedin.com/in/sandialau/">Sandia Trent on LinkedIn</a>
+    <a href="https://www.linkedin.com/in/ji-hee-han-4431204/">Ji Hee Han on LinkedIn</a>
+  </div>
+</footer>
+</body>
+</html>
