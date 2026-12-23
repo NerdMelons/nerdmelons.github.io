@@ -5,6 +5,7 @@ The NerdMelons website: Home, How we build, and the apps' privacy policies. Plai
 ## Editing
 
 - **Home** is `index.html`, **How we build** is `how-we-build/index.html`. Both use `assets/site.css`.
+- **After changing `assets/site.css`**, raise the number in `site.css?v=…` on every page (`index.html`, `how-we-build/index.html`, `shelfish/index.html`, `_layouts/page.html`). Browsers keep the stylesheet for 10 minutes, so without it visitors can see a new page with old styles.
 - **Privacy policies** are Markdown, e.g. `shelfish/privacy.md`. Edit the text and commit, on github.com if you like; GitHub Pages rebuilds the page in a minute or two. Keep the front matter (the lines between `---`) as it is.
 - A page with `published: false` in its front matter is not put on the site. Remove that line to publish it, and update its effective date.
 
