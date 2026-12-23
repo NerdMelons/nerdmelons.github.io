@@ -2,13 +2,11 @@
 layout: page
 title: Shelfish privacy policy
 permalink: /shelfish/privacy/
-# Not live until the partners settle the open review points (who is named, Anthropic retention wording).
-published: false
 ---
 
 # Shelfish privacy policy
 
-Effective [DATE IT GOES LIVE]
+Effective 23 December 2026
 
 ## Summary
 
