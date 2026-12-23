@@ -19,6 +19,8 @@ LINK_HOSTS = {
     "www.nerdmelons.com", "www.anthropic.com", "privacy.anthropic.com", "openlibrary.org",
     "archive.org", "policies.google.com", "developers.google.com", "www.cloudflare.com", "books.google.com",
 }
+# The only host a page may load from: Cloudflare Web Analytics (no cookies, nothing personal).
+LOAD_HOSTS = {"static.cloudflareinsights.com"}
 SKIP_FILES = {"README.md"}
 SKIP_DIRS = {".git", ".superpowers", "docs", "scripts", "node_modules", "_site", ".jekyll-cache"}
 
@@ -83,7 +85,7 @@ def check(root):
         for src in page.loads:
             for part in src.split(","):
                 url = part.strip().split(" ")[0]
-                if urlparse(url).scheme in ("http", "https") or url.startswith("//"):
+                if (urlparse(url).scheme in ("http", "https") or url.startswith("//")) and urlparse(url).hostname not in LOAD_HOSTS:
                     problems.append(f"{name}: loads from another host: {url}")
         for href in page.links:
             u = urlparse(href)

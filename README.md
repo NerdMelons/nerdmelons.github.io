@@ -11,7 +11,7 @@ The NerdMelons website: Home, How we build, and the apps' privacy policies. Plai
 
 ## Rules
 
-- Nothing is loaded from other sites: no analytics, cookies, embeds or Google Fonts. Fonts live in `assets/fonts` (SIL Open Font License, see `LICENSES.txt`).
+- Nothing is loaded from other sites except Cloudflare Web Analytics, which counts visits without cookies or personal data (added 23 December 2026; dashboard: Cloudflare → Analytics & Logs → Web Analytics). No other analytics, cookies, embeds or Google Fonts. Fonts live in `assets/fonts` (SIL Open Font License, see `LICENSES.txt`).
 - Screenshots come from the Shelfish beta or the Shelfhop prototype, never Shelfish Private.
 
 ## Checking before a push

@@ -23,7 +23,7 @@ NerdMelons is Sandia's and Ji Hee's two-person app workshop. The site does two j
 
 ## Anti-goals
 
-- **No tracking.** No analytics, no cookies, no third-party scripts. The site should keep the same promise as the apps: nothing collected to sell. A privacy policy page that tracks its readers would undercut itself.
+- **No tracking.** No analytics, no cookies, no third-party scripts. The site should keep the same promise as the apps: nothing collected to sell. A privacy policy page that tracks its readers would undercut itself. Changed 23 December 2026: Cloudflare Web Analytics added to count visits. It sets no cookies and collects nothing personal; it is the only outside script.
 - No personal library data, and nothing from Shelfish Private: screenshots come from the beta or the prototype only.
 
 ## Approaches considered
