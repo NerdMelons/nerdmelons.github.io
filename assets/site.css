@@ -113,4 +113,5 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.08; margin: 0; }
   .hero-logo { width: 200px; height: 200px; }
   .band h2 { font-size: 40px; }
   .barnav .links { margin-left: 0; }
+  .site-footer .wrap { flex-direction: column; gap: 10px; }
 }
