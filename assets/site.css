@@ -57,7 +57,7 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.08; margin: 0; }
 .band h2 { font-size: 48px; line-height: 1.05; }
 .band p { margin: 12px 0 0; font-size: 18px; max-width: 480px; }
 .badge { display: inline-block; margin-top: 16px; border: 2px solid currentColor; border-radius: 99px; padding: 4px 14px; font-size: 14px; font-weight: 700; }
-.band-links { margin-top: 14px; font-size: 15px; }
+.band p.band-links { margin-top: 14px; font-size: 14px; }  /* same size as the badge */
 .phone { display: block; width: 180px; height: 390px; object-fit: cover; object-position: top; border: 3px solid var(--ink); border-radius: 22px; flex: none; }
 .band.shelfish { background: var(--red); color: #fff; }
 .band.shelfish a { color: #fff; }
@@ -70,7 +70,6 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.08; margin: 0; }
 .band.ordinary-days .phone { border-color: #173654; }
 .band.ordinary-days .app-logo { margin-bottom: 14px; border-color: #173654; }
 .band.ordinary-days h2 { font-family: "Noto Serif", Georgia, serif; font-weight: 400; font-size: 40px; }
-.band.ordinary-days .aside { font-family: "Noto Serif", Georgia, serif; font-style: italic; }
 .band.ordinary-days .badge { border-color: #173654; color: #173654; }
 .app-logo { display: block; width: 150px; height: 150px; background: #fff; border: 3px solid var(--ink); border-radius: 22px; }
 .band.build { background: var(--green); color: var(--paper); }
