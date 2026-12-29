@@ -62,6 +62,14 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.08; margin: 0; }
 .band.shelfish .phone { border-color: #fff; }
 .band.shelfish .app-logo { margin-bottom: 14px; }
 .band.shelfhop { background: var(--yellow); }
+/* Ordinary Days keeps its own paper and ink: the quiet band */
+.band.ordinary-days { background: #F7F4ED; color: #173654; }
+.band.ordinary-days a { color: #173654; }
+.band.ordinary-days .phone { border-color: #173654; }
+.band.ordinary-days .app-logo { margin-bottom: 14px; border-color: #173654; }
+.band.ordinary-days h2 { font-family: "Noto Serif", Georgia, serif; font-weight: 400; font-size: 40px; }
+.band.ordinary-days .aside { font-family: "Noto Serif", Georgia, serif; font-style: italic; }
+.band.ordinary-days .badge { border-color: #173654; color: #173654; }
 .app-logo { display: block; width: 150px; height: 150px; background: #fff; border: 3px solid var(--ink); border-radius: 22px; }
 .band.build { background: var(--green); color: var(--paper); }
 .band.build .wrap { display: block; }
