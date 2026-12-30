@@ -86,6 +86,9 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.08; margin: 0; }
 .app-hero .tagline { margin-top: 14px; max-width: 620px; }
 .app-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin: 20px 0 0; font-size: 15px; font-weight: 600; }
 .app-meta .badge { margin-top: 0; }
+.later { display: inline-block; margin-left: 10px; font-size: 14px; font-weight: 600; opacity: .8; }  /* "iPhone later", beside the badge */
+.app-meta .later { margin-left: 0; }
+.privacy-line { margin: 22px 0 0; font-size: 13px; font-weight: 400; opacity: .85; }  /* the app pages' privacy link: last, small */
 .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 24px; font-size: 15px; line-height: 1.4; }
 .cta-row span { max-width: 380px; }
 .app-hero a.cta { display: inline-block; font-size: 17px; font-weight: 700; padding: 12px 20px; border-radius: 99px; border: 2px solid var(--ink); background: var(--yellow); color: var(--ink); text-decoration: none; box-shadow: 4px 4px 0 var(--ink); }
@@ -191,6 +194,7 @@ h1, h2, h3 { font-family: var(--serif); line-height: 1.08; margin: 0; }
 .prose th { background: #fff; }
 
 @media (max-width: 600px) {
+  .band .later { display: block; margin: 8px 0 0; }
   .hero-logo { width: 200px; height: 200px; }
   .band h2 { font-size: 40px; }
   .barnav .links { margin-left: 0; }
